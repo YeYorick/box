@@ -110,7 +110,7 @@ start_menu(){
 	 yellow " 2. 融合怪测评脚本 "
 	 yellow " 3. vps 回程路由 "
 	 yellow " 4. 流媒体检测 一  "
-	 yellow " 5. 流媒体检测 二 "
+#	 yellow " 5. 流媒体检测 二 "
 	 yellow " 6. Warp "
 	 yellow " 7. NodeQuality "
 #	 yellow " 8. 禁用IPV6 "
